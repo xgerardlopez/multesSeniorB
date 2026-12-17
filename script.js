@@ -19,7 +19,7 @@ const ordreJugadors = [
   "Barros",
   "Bruno",
   "Balada",
-  "Calvo"
+  "Alonso"
 ];
 
 const normalitzarNom = (nom = "") => nom
@@ -41,7 +41,7 @@ const dorsalsJugadors = {
   barros: "22",
   bruno: "24",
   balada: "C",
-  calvo: "C"
+  alonso: "?"
 };
 
 function parsejarCSV(text) {
